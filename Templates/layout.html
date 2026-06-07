@@ -4,11 +4,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact - Chai Aur Code</title>
+  <title>{% block title %}{% endblock %}</title>
   <link rel="stylesheet" href="{% static 'style.css' %}">
 </head>
 <body>
-  <h1>Contact Us</h1>
-  <p>Get in touch with us. We'd love to hear from you!</p>
+  {% block content %}{% endblock %}
 </body>
 </html>
