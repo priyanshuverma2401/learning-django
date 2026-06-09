@@ -22,4 +22,5 @@ urlpatterns = [
     path('', views.all_chai, name="chai"),
     path('masalachai/', views.masalachai, name="masalachai"),
     path('greentea/', views.greenTea, name="GreenTea"),
+    path("<int:chai_id>/", views.chai_details, name="chai_details")
 ]

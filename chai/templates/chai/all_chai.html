@@ -4,4 +4,12 @@
 
 {% block content %}
 <h1>This is all chai page</h1>
+
+{% for chai in chais %}
+  <div>
+    <img src="{{chai.image.url}}" alt="">
+    <h1>{{chai.name}}</h1>
+  </div>
+{% endfor %}
+
 {% endblock %}
